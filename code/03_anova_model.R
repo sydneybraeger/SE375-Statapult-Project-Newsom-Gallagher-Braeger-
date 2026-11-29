@@ -10,8 +10,8 @@ if (!exists("doe")) source("code/01_load_clean.R")
 # (all main effects + all interactions).
 # Question: how many error degrees of freedom will that model have? (32 - ?)
 #
-# full_model <- aov( ??? , data = doe)
-# summary(full_model)
+full_model <- aov(distance ~ hook_f * tension_f * stop_f * arm_f, data = doe)
+summary(full_model)
 
 
 # ---- TODO 2: Effect estimates -----------------------------------------------

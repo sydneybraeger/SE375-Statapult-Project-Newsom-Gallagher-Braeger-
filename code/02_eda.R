@@ -20,10 +20,10 @@ save_png <- function(file, expr, width = 900, height = 600) {
 
 
 # ---- TODO 2: Interaction plots ----------------------------------------------
-# Use interaction.plot(x.factor, trace.factor, response) for the six
+#Use interaction.plot(x.factor, trace.factor, response) for the six
 # two-factor pairs. Non-parallel lines suggest an interaction.
 # Question: which pairs look the least parallel?
 
 
 # ---- TODO 3 (optional): Distance vs. run order ------------------------------
-# plot(doe$run_order, doe$distance) -- any drift over the session (band wear)?
+#plot(doe$run_order, doe$distance) -- any drift over the session (band wear)?
