@@ -1,0 +1,7 @@
+Analysis of Variance Table
+
+Model 1: distance ~ hook_f * tension_f * stop_f + arm_f + stop_f:arm_f
+Model 2: distance ~ hook_f * tension_f * stop_f * arm_f
+  Res.Df    RSS Df Sum of Sq      F Pr(>F)
+1     22 1703.9                           
+2     16 1060.5  6    643.44 1.6179 0.2061

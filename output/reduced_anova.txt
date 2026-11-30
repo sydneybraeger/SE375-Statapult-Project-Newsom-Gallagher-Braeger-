@@ -1,0 +1,13 @@
+                        Df Sum Sq Mean Sq F value   Pr(>F)    
+hook_f                   1     20      20   0.252 0.620538    
+tension_f                1   6356    6356  82.068 7.06e-09 ***
+stop_f                   1   2984    2984  38.524 3.02e-06 ***
+arm_f                    1   2032    2032  26.236 3.92e-05 ***
+hook_f:tension_f         1    657     657   8.483 0.008069 ** 
+hook_f:stop_f            1   1639    1639  21.159 0.000139 ***
+tension_f:stop_f         1    185     185   2.392 0.136206    
+stop_f:arm_f             1    428     428   5.523 0.028146 *  
+hook_f:tension_f:stop_f  1    399     399   5.152 0.033367 *  
+Residuals               22   1704      77                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

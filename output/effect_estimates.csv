@@ -1,0 +1,16 @@
+"term","effect","p_value","significant"
+"B_tension",28.19,3.67e-08,TRUE
+"C_stop",-19.31,5.01e-06,TRUE
+"D_arm",15.94,4.51e-05,TRUE
+"A_hook:C_stop",-14.31,0.000138,TRUE
+"A_hook:B_tension",-9.06,0.00622,TRUE
+"C_stop:D_arm",-7.31,0.0218,TRUE
+"A_hook:B_tension:C_stop",-7.06,0.026,TRUE
+"A_hook:B_tension:C_stop:D_arm",-5.81,0.0605,FALSE
+"A_hook:C_stop:D_arm",-5.31,0.0835,FALSE
+"B_tension:C_stop",-4.81,0.114,FALSE
+"B_tension:D_arm",3.44,0.25,FALSE
+"A_hook:D_arm",1.94,0.51,FALSE
+"A_hook:B_tension:D_arm",1.69,0.566,FALSE
+"A_hook",-1.56,0.595,FALSE
+"B_tension:C_stop:D_arm",-0.06,0.983,FALSE

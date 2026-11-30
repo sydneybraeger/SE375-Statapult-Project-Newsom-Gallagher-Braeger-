@@ -1,0 +1,12 @@
+
+	Shapiro-Wilk normality test
+
+data:  res
+W = 0.98004, p-value = 0.8007
+
+
+	Bartlett test of homogeneity of variances
+
+data:  distance by interaction(hook_f, tension_f, stop_f, arm_f)
+Bartlett's K-squared = 13.944, df = 15, p-value = 0.5298
+
